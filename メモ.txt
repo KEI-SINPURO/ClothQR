@@ -14,4 +14,4 @@ https://kei-sinpuro.github.io/ClothQR/?id=waido-p&autoplay=true
 https://kei-sinpuro.github.io/ClothQR/?id=maxi-s&autoplay=true
 
 6. ユーティリティオーバーサイズシャツ:
-https://kei-sinpuro.github.io/ClothQR/o?id=oversized-s&autoplay=true
+https://kei-sinpuro.github.io/ClothQR/?id=oversized-s&autoplay=true
